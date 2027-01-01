@@ -1,5 +1,5 @@
 const prefix = 'puzzle-pond-'
-const version = prefix + 'e3cbcb65e5b790fb'
+const version = prefix + 'cc165952a0d850e0'
 const base = self.registration.scope
 const assets = ['index.html','app.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 const urls = assets.map(name => new URL(name,base).href)
